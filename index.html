@@ -65,7 +65,7 @@ body.light .mbox{background:#fff;color:#0f172a}
 .fwa{position:fixed;bottom:18px;right:18px;width:52px;height:52px;border-radius:50%;background:var(--wa);color:#052e16;display:flex;align-items:center;justify-content:center;font-size:1.4rem;border:none;box-shadow:0 6px 20px rgba(37,211,102,.4);z-index:90}
 footer{text-align:center;padding:2rem 5% 3rem;color:var(--mut);font-size:.82rem;border-top:1px solid var(--brd);margin-top:1rem}
 @media(max-width:600px){.links a{display:none}.hero h1{font-size:1.75rem}.sgrid{grid-template-columns:1fr}}
-</style>
+.ic{width:17px;height:17px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px;flex-shrink:0}.fwa .ic{width:24px;height:24px;vertical-align:0}</style>
 </head>
 <body>
 <header>
@@ -74,7 +74,7 @@ footer{text-align:center;padding:2rem 5% 3rem;color:var(--mut);font-size:.82rem;
     <a href="#projets">Projets</a>
     <a href="#apropos">À propos</a>
     <a href="#contact">Contact</a>
-    <button class="tbtn" onclick="document.body.classList.toggle('light')">🌓</button>
+    <button class="tbtn" onclick="document.body.classList.toggle('light')"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button>
   </div>
 </header>
 <div class="hero">
@@ -82,19 +82,19 @@ footer{text-align:center;padding:2rem 5% 3rem;color:var(--mut);font-size:.82rem;
     <img src="https://githubusercontent.comAlbert-Junior" alt="Albert-Junior" class="av-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
     <div class="av-fb">AJ</div>
   </div>
-  <div class="badge-loc">📍 Kinshasa, RDC • Axe Matrix</div>
+  <div class="badge-loc"><svg class="ic" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Kinshasa, RDC • Axe Matrix</div>
   <h1>Albert-Junior Tshimbalanga Yann</h1>
   <h2>Développeur Mobile, Game Designer & Logisticien</h2>
   <p>Je conçois des applications Android haute performance (audio HD avec Mode DJ, régie Bluetooth multi-enceintes), des assistants vocaux IA hors-ligne et des jeux narratifs.</p>
   <div class="btns">
-    <a href="#projets" class="btn btn-p">🚀 Découvrir mes 4 projets</a>
-    <button onclick="wa('Bonjour Albert-Junior, je viens de visiter ton portfolio.')" class="btn btn-w">💬 Discuter sur WhatsApp</button>
+    <a href="#projets" class="btn btn-p"><svg class="ic" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg> Découvrir mes 4 projets</a>
+    <button onclick="wa('Bonjour Albert-Junior, je viens de visiter ton portfolio.')" class="btn btn-w"><svg class="ic" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg> Discuter sur WhatsApp</button>
   </div>
 </div>
 <section id="projets">
   <h2 class="stitle">Mes Créations en Cours</h2>
   <p class="ssub">Clique sur « Architecture » pour explorer la fiche technique détaillée.</p>
-  <input type="text" id="q" class="srch" placeholder="🔍 Rechercher (DJ, Kotlin, Bluetooth, Jeu...)" onkeyup="srch()">
+  <input type="text" id="q" class="srch" placeholder="<svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> Rechercher (DJ, Kotlin, Bluetooth, Jeu...)" onkeyup="srch()">
   <div class="flts">
     <button class="fbtn act" onclick="flt('all',this)">Tous (4)</button>
     <button class="fbtn" onclick="flt('audio',this)">Audio & Musique</button>
@@ -103,36 +103,36 @@ footer{text-align:center;padding:2rem 5% 3rem;color:var(--mut);font-size:.82rem;
   </div>
   <div class="grid">
     <div class="card" data-c="audio">
-      <span class="pill">⚙️ 85%</span>
-      <h3>🎵 Vortex</h3>
+      <span class="pill"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg> 85%</span>
+      <h3><svg class="ic" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg> Vortex</h3>
       <p class="cdesc">Lecteur de musique HD à commande vocale avec Mode DJ pour une musique instantanée en continu (fondu/crossfade), classement par styles et mode 100 % offline.</p>
       <div class="pbar"><div class="pfill" style="width:85%"></div></div>
       <div class="tags"><span class="tag">Audio HD</span><span class="tag">Mode DJ</span><span class="tag">Offline</span></div>
-      <div class="cact"><button onclick="det('vortex')" class="clink">🔍 Architecture</button><button onclick="wa('Infos sur Vortex')" class="clink">Tester →</button></div>
+      <div class="cact"><button onclick="det('vortex')" class="clink"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> Architecture</button><button onclick="wa('Infos sur Vortex')" class="clink">Tester →</button></div>
     </div>
     <div class="card" data-c="ia">
-      <span class="pill">⚙️ 75%</span>
-      <h3>🎙️ AXELLE</h3>
+      <span class="pill"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg> 75%</span>
+      <h3><svg class="ic" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg> AXELLE</h3>
       <p class="cdesc">Assistant vocal contextuel et 100 % gratuit ("Hey Axelle") qui adapte la lecture des messages selon l'appareil (écouteurs, haut-parleur, Bluetooth) sans coût serveur.</p>
       <div class="pbar"><div class="pfill" style="width:75%"></div></div>
       <div class="tags"><span class="tag">Kotlin</span><span class="tag">Vosk / Porcupine</span><span class="tag">On-Device AI</span></div>
-      <div class="cact"><button onclick="det('axelle')" class="clink">🔍 Architecture</button><button onclick="wa('Infos sur AXELLE')" class="clink">Suivre →</button></div>
+      <div class="cact"><button onclick="det('axelle')" class="clink"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> Architecture</button><button onclick="wa('Infos sur AXELLE')" class="clink">Suivre →</button></div>
     </div>
     <div class="card" data-c="audio">
-      <span class="pill">⚙️ 70%</span>
-      <h3>🎛️ Matrix</h3>
+      <span class="pill"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg> 70%</span>
+      <h3><svg class="ic" viewBox="0 0 24 24"><line x1="4" x2="4" y1="21" y2="14"/><line x1="4" x2="4" y1="10" y2="3"/><line x1="12" x2="12" y1="21" y2="12"/><line x1="12" x2="12" y1="8" y2="3"/><line x1="20" x2="20" y1="21" y2="16"/><line x1="20" x2="20" y1="12" y2="3"/><line x1="2" x2="6" y1="14" y2="14"/><line x1="10" x2="14" y1="8" y2="8"/><line x1="18" x2="22" y1="16" y2="16"/></svg> Matrix</h3>
       <p class="cdesc">Régie sonore portable synchronisant plusieurs enceintes Bluetooth simultanément sans matériel externe, avec calibration anti-latence et modes Miroir, Stéréo Split et Zones.</p>
       <div class="pbar"><div class="pfill" style="width:70%"></div></div>
       <div class="tags"><span class="tag">Kotlin</span><span class="tag">C++ Oboe</span><span class="tag">Multi-Room</span></div>
-      <div class="cact"><button onclick="det('matrix')" class="clink">🔍 Architecture</button><button onclick="wa('Infos sur Matrix')" class="clink">Suivre →</button></div>
+      <div class="cact"><button onclick="det('matrix')" class="clink"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> Architecture</button><button onclick="wa('Infos sur Matrix')" class="clink">Suivre →</button></div>
     </div>
     <div class="card" data-c="game">
-      <span class="pill">🎮 GDD 65%</span>
-      <h3>🕵️ L'Est le Congo</h3>
+      <span class="pill"><svg class="ic" viewBox="0 0 24 24"><line x1="6" x2="10" y1="12" y2="12"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="15" x2="15.01" y1="13" y2="13"/><line x1="18" x2="18.01" y1="11" y2="11"/><rect width="20" height="12" x="2" y="6" rx="2"/></svg> GDD 65%</span>
+      <h3><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg> L'Est le Congo</h3>
       <p class="cdesc">Jeu vidéo d'action-espionnage tactique (style 007) ancré dans l'histoire contemporaine de la RDC (1960 à nos jours), mêlant infiltration sociale et reconstitution fidèle.</p>
       <div class="pbar"><div class="pfill" style="width:65%"></div></div>
       <div class="tags"><span class="tag">Game Design</span><span class="tag">Unreal Engine 5</span><span class="tag">RDC</span></div>
-      <div class="cact"><button onclick="det('congo')" class="clink">🔍 Architecture</button><button onclick="wa('Infos sur L Est le Congo')" class="clink">Suivre →</button></div>
+      <div class="cact"><button onclick="det('congo')" class="clink"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> Architecture</button><button onclick="wa('Infos sur L Est le Congo')" class="clink">Suivre →</button></div>
     </div>
   </div>
 </section>
@@ -147,12 +147,12 @@ footer{text-align:center;padding:2rem 5% 3rem;color:var(--mut);font-size:.82rem;
     <div class="box">
       <h3>Domaines Clés</h3>
       <div class="sklist">
-        <span class="sk">📱 Android (Kotlin & C++)</span>
-        <span class="sk">🎧 Audio Haute Définition</span>
-        <span class="sk">🤖 IA Vocale Hors-Ligne</span>
-        <span class="sk">🎮 Game Design (UE5)</span>
-        <span class="sk">📦 Logistique & Stocks</span>
-        <span class="sk">🚀 Entrepreneuriat Tech</span>
+        <span class="sk"><svg class="ic" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></svg> Android (Kotlin & C++)</span>
+        <span class="sk"><svg class="ic" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg> Audio Haute Définition</span>
+        <span class="sk"><svg class="ic" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg> IA Vocale Hors-Ligne</span>
+        <span class="sk"><svg class="ic" viewBox="0 0 24 24"><line x1="6" x2="10" y1="12" y2="12"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="15" x2="15.01" y1="13" y2="13"/><line x1="18" x2="18.01" y1="11" y2="11"/><rect width="20" height="12" x="2" y="6" rx="2"/></svg> Game Design (UE5)</span>
+        <span class="sk"><svg class="ic" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg> Logistique & Stocks</span>
+        <span class="sk"><svg class="ic" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg> Entrepreneuriat Tech</span>
       </div>
     </div>
   </div>
@@ -164,14 +164,14 @@ footer{text-align:center;padding:2rem 5% 3rem;color:var(--mut);font-size:.82rem;
     <form onsubmit="fwa(event)">
       <input type="text" id="n" placeholder="Votre nom" required>
       <textarea id="m" rows="3" placeholder="Votre message" required></textarea>
-      <button type="submit" class="btn btn-w" style="width:100%;justify-content:center">💬 Envoyer sur WhatsApp</button>
+      <button type="submit" class="btn btn-w" style="width:100%;justify-content:center"><svg class="ic" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg> Envoyer sur WhatsApp</button>
     </form>
     <div class="sgrid">
-      <button onclick="ml()" class="cbtn full"><span>✉️ ajtshimbalanga@gmail.com</span><span>↗</span></button>
-      <button onclick="cp()" class="cbtn full"><span>📋 Copier l'adresse e-mail</span><span id="cps" style="color:var(--acc)">Copier</span></button>
-      <button onclick="op('https://github.com/Albert-Junior')" class="cbtn"><span>💻 GitHub</span><span>↗</span></button>
-      <button onclick="op('https://linkedin.comalbert-junior-tshimbalanga-yann-91880b3b3')" class="cbtn"><span>💼 LinkedIn</span><span>↗</span></button>
-      <button onclick="op('https://youtube.com@albertjuniortshimbalangayann')" class="cbtn full"><span>▶️ Chaîne YouTube</span><span>↗</span></button>
+      <button onclick="ml()" class="cbtn full"><span><svg class="ic" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> ajtshimbalanga@gmail.com</span><span>↗</span></button>
+      <button onclick="cp()" class="cbtn full"><span><svg class="ic" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg> Copier l'adresse e-mail</span><span id="cps" style="color:var(--acc)">Copier</span></button>
+      <button onclick="op('https://github.com/Albert-Junior')" class="cbtn"><span><svg class="ic" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> GitHub</span><span>↗</span></button>
+      <button onclick="op('https://linkedin.comalbert-junior-tshimbalanga-yann-91880b3b3')" class="cbtn"><span><svg class="ic" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg> LinkedIn</span><span>↗</span></button>
+      <button onclick="op('https://youtube.com@albertjuniortshimbalangayann')" class="cbtn full"><span><svg class="ic" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg> Chaîne YouTube</span><span>↗</span></button>
     </div>
   </div>
 </section>
@@ -182,10 +182,10 @@ footer{text-align:center;padding:2rem 5% 3rem;color:var(--mut);font-size:.82rem;
     <h3 id="mt" style="color:var(--acc);margin-bottom:.5rem"></h3>
     <p id="md" style="color:var(--mut);margin-bottom:1rem;font-size:.9rem"></p>
     <ul id="mlist" style="padding-left:1.2rem;margin-bottom:1.2rem;font-size:.88rem"></ul>
-    <button id="mwa" class="btn btn-w" style="width:100%;justify-content:center">💬 Discuter sur WhatsApp</button>
+    <button id="mwa" class="btn btn-w" style="width:100%;justify-content:center"><svg class="ic" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg> Discuter sur WhatsApp</button>
   </div>
 </div>
-<button onclick="wa('Bonjour Albert-Junior !')" class="fwa" aria-label="WhatsApp">💬</button>
+<button onclick="wa('Bonjour Albert-Junior !')" class="fwa" aria-label="WhatsApp"><svg class="ic" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></button>
 <script>
 const t="243"+"834308382",e="ajtshimbalanga"+"@"+"gmail.com";
 function wa(x){window.open("https://wa.me"+t+"?text="+encodeURIComponent(x),"_blank")}
