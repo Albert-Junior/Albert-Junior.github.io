@@ -1,102 +1,198 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Albert-Junior Tshimbalanga Yann | Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Albert-Junior Tshimbalanga Yann | Axe Matrix</title>
 <style>
-:root{--bg:#06070b;--sec:#0c0f17;--card:#121622;--pri:#6366f1;--acc:#06b6d4;--wa:#25D366;--warn:#f59e0b;--txt:#f8fafc;--mut:#94a3b8;--brd:#1e293b}
-body.light{--bg:#f8fafc;--sec:#f1f5f9;--card:#fff;--txt:#0f172a;--mut:#475569;--brd:#cbd5e1}
-*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,sans-serif;scroll-behavior:smooth}
-body{background:var(--bg);color:var(--txt);line-height:1.6}
-a,button{text-decoration:none;color:inherit;cursor:pointer}
-header{background:var(--sec);position:sticky;top:0;z-index:99;border-bottom:1px solid var(--brd);padding:1rem 5%;display:flex;justify-content:space-between;align-items:center}
-.logo{font-weight:800;font-size:1.1rem;background:linear-gradient(90deg,var(--pri),var(--acc));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.links{display:flex;gap:1rem;align-items:center}.links a{font-size:.9rem;color:var(--mut)}
-.hero{text-align:center;padding:3.5rem 5% 2.5rem;max-width:850px;margin:auto}
-.av{width:76px;height:76px;border-radius:50%;margin:0 auto 1rem;background:linear-gradient(135deg,var(--pri),var(--acc));display:flex;align-items:center;justify-content:center;font-size:1.7rem;font-weight:800;color:#fff}
-.hero h1{font-size:2rem;margin-bottom:.4rem}.hero h2{font-size:1.1rem;color:var(--acc);margin-bottom:1rem}.hero p{color:var(--mut);margin-bottom:1.5rem}
+:root{--bg:#050811;--sec:rgba(12,17,29,.85);--card:rgba(19,26,44,.78);--pri:#6366f1;--acc:#06b6d4;--wa:#25D366;--warn:#f59e0b;--txt:#f8fafc;--mut:#94a3b8;--brd:rgba(148,163,184,.16);--glow:rgba(99,102,241,.2)}
+body.light{--bg:#f1f5f9;--sec:rgba(255,255,255,.9);--card:rgba(255,255,255,.95);--txt:#0f172a;--mut:#475569;--brd:rgba(15,23,42,.12);--glow:rgba(6,182,212,.15)}
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,-apple-system,sans-serif;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);line-height:1.6;background-image:radial-gradient(circle at 50% 0%,var(--glow),transparent 55%)}
+a,button{text-decoration:none;color:inherit;cursor:pointer;transition:all .2s ease}
+header{background:var(--sec);backdrop-filter:blur(12px);position:sticky;top:0;z-index:99;border-bottom:1px solid var(--brd);padding:.9rem 5%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:1.05rem;background:linear-gradient(90deg,var(--pri),var(--acc));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.links{display:flex;gap:1.1rem;align-items:center}.links a{font-size:.9rem;color:var(--mut);font-weight:500}.links a:hover{color:var(--acc)}
+.tbtn{background:var(--card);border:1px solid var(--brd);padding:.35rem .65rem;border-radius:8px}
+.hero{text-align:center;padding:3.5rem 5% 2.2rem;max-width:850px;margin:auto}
+.av-wrap{width:96px;height:96px;border-radius:50%;margin:0 auto 1.1rem;padding:3px;background:linear-gradient(135deg,var(--pri),var(--acc));box-shadow:0 8px 25px rgba(6,182,212,.25)}
+.av-img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;background:var(--bg)}
+.av-fb{width:100%;height:100%;border-radius:50%;display:none;align-items:center;justify-content:center;font-size:1.8rem;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--pri),var(--acc))}
+.badge-loc{display:inline-block;padding:.3rem .85rem;border-radius:50px;background:rgba(6,182,212,.12);border:1px solid rgba(6,182,212,.3);color:var(--acc);font-size:.8rem;font-weight:600;margin-bottom:.8rem}
+.hero h1{font-size:2.1rem;line-height:1.2;margin-bottom:.45rem}
+.hero h2{font-size:1.05rem;color:var(--mut);font-weight:500;margin-bottom:1rem}
+.hero p{color:var(--mut);font-size:.95rem;max-width:640px;margin:0 auto 1.6rem}
 .btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
-.btn{padding:.8rem 1.5rem;border-radius:10px;font-weight:600;border:none;display:inline-flex;align-items:center;gap:.4rem}
-.btn-p{background:linear-gradient(135deg,var(--pri),var(--acc));color:#fff}.btn-w{background:var(--wa);color:#052e16;font-weight:700}
-section{padding:3rem 5%;max-width:1100px;margin:auto}.stitle{font-size:1.7rem;text-align:center;margin-bottom:.4rem}.ssub{color:var(--mut);text-align:center;margin-bottom:1.8rem}
-.srch{display:block;width:100%;max-width:380px;margin:0 auto 1rem;padding:.7rem 1rem;border-radius:50px;border:1px solid var(--brd);background:var(--card);color:var(--txt);text-align:center}
+.btn{padding:.8rem 1.4rem;border-radius:12px;font-weight:600;border:none;display:inline-flex;align-items:center;gap:.45rem;font-size:.92rem}
+.btn-p{background:linear-gradient(135deg,var(--pri),var(--acc));color:#fff;box-shadow:0 6px 20px rgba(99,102,241,.3)}
+.btn-w{background:var(--wa);color:#052e16;font-weight:700}
+section{padding:2.8rem 5%;max-width:1100px;margin:auto}
+.stitle{font-size:1.7rem;text-align:center;margin-bottom:.35rem}
+.ssub{color:var(--mut);text-align:center;margin-bottom:1.6rem;font-size:.9rem}
+.srch{display:block;width:100%;max-width:400px;margin:0 auto 1rem;padding:.75rem 1.2rem;border-radius:50px;border:1px solid var(--brd);background:var(--card);color:var(--txt);text-align:center;font-size:.9rem;outline:none}
 .flts{display:flex;justify-content:center;gap:.5rem;flex-wrap:wrap;margin-bottom:1.8rem}
-.fbtn{background:var(--card);border:1px solid var(--brd);color:var(--mut);padding:.4rem .9rem;border-radius:50px;font-size:.82rem;font-weight:600}.fbtn.act{background:var(--pri);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
-.card{background:var(--card);border:1px solid var(--brd);border-radius:14px;padding:1.5rem;display:flex;flex-direction:column;position:relative}
-.card.hid{display:none}.pill{position:absolute;top:12px;right:12px;background:rgba(245,158,11,.2);color:var(--warn);padding:.2rem .6rem;border-radius:50px;font-size:.7rem;font-weight:700}
-.cdesc{color:var(--mut);font-size:.9rem;margin:.6rem 0 1rem;flex-grow:1}
-.pbar{width:100%;height:6px;background:var(--brd);border-radius:10px;overflow:hidden;margin-bottom:1rem}.pfill{height:100%;background:linear-gradient(90deg,var(--pri),var(--acc))}
-.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}.tag{background:var(--sec);border:1px solid var(--brd);color:var(--mut);padding:.2rem .55rem;border-radius:6px;font-size:.74rem}
-.cact{display:flex;justify-content:space-between;border-top:1px solid var(--brd);padding-top:.8rem}.clink{color:var(--acc);font-weight:600;font-size:.86rem;background:none;border:none}
-.box{background:var(--card);border:1px solid var(--brd);padding:1.6rem;border-radius:14px}
-.cbox{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;background:var(--card);border:1px solid var(--brd);padding:1.6rem;border-radius:14px}
-.cbox input,.cbox textarea{width:100%;padding:.75rem;border-radius:8px;border:1px solid var(--brd);background:var(--bg);color:var(--txt);margin-bottom:.8rem}
-.cbtn{background:var(--bg);border:1px solid var(--brd);padding:.8rem 1rem;border-radius:8px;font-weight:600;display:flex;justify-content:space-between;width:100%;margin-bottom:.7rem}
-.cbtn.w{background:var(--wa);color:#052e16;justify-content:center;font-weight:700}
-.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:999;align-items:center;justify-content:center;padding:1rem}.modal.open{display:flex}
-.mbox{background:var(--card);border:1px solid var(--pri);border-radius:14px;max-width:500px;width:100%;padding:1.6rem;position:relative}
-.mclose{position:absolute;top:10px;right:14px;background:none;border:none;color:var(--mut);font-size:1.4rem}
-.fwa{position:fixed;bottom:18px;right:18px;background:var(--wa);color:#052e16;padding:.75rem 1.1rem;border-radius:50px;font-weight:700;border:none;z-index:99}
-footer{text-align:center;padding:2rem 5% 4.5rem;color:var(--mut);font-size:.82rem;border-top:1px solid var(--brd)}
-@media(max-width:600px){.links a{display:none}}
-</style></head><body>
-<header><div class="logo">ALBERT-JUNIOR T.Y.</div><div class="links"><a href="#projets">Projets</a><a href="#apropos">À propos</a><a href="#contact">Contact</a><button onclick="document.body.classList.toggle('light')" style="background:none;border:1px solid var(--brd);padding:.3rem .6rem;border-radius:6px">☀️</button></div></header>
-
+.fbtn{background:var(--card);border:1px solid var(--brd);color:var(--mut);padding:.45rem .95rem;border-radius:50px;font-size:.82rem;font-weight:600}
+.fbtn.act{background:linear-gradient(135deg,var(--pri),var(--acc));color:#fff;border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--brd);border-radius:18px;padding:1.5rem;display:flex;flex-direction:column;position:relative;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--acc)}
+.card.hid{display:none}
+.pill{position:absolute;top:14px;right:14px;background:rgba(245,158,11,.15);border:1px solid rgba(245,158,11,.3);color:var(--warn);padding:.22rem .65rem;border-radius:50px;font-size:.72rem;font-weight:700}
+.card h3{font-size:1.15rem;padding-right:4.2rem}
+.cdesc{color:var(--mut);font-size:.9rem;margin:.7rem 0 1rem;flex-grow:1}
+.pbar{width:100%;height:7px;background:rgba(148,163,184,.18);border-radius:10px;overflow:hidden;margin-bottom:1rem}
+.pfill{height:100%;border-radius:10px;background:linear-gradient(90deg,var(--pri),var(--acc))}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}
+.tag{background:rgba(99,102,241,.1);border:1px solid var(--brd);color:var(--txt);padding:.22rem .6rem;border-radius:8px;font-size:.74rem}
+.cact{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--brd);padding-top:.85rem}
+.clink{color:var(--acc);font-weight:600;font-size:.86rem;background:none;border:none}
+.bento{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:1.4rem}
+.box{background:var(--card);border:1px solid var(--brd);border-radius:18px;padding:1.5rem}
+.box h3{color:var(--acc);margin-bottom:.7rem;font-size:1.12rem}
+.sklist{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}
+.sk{background:rgba(6,182,212,.1);border:1px solid rgba(6,182,212,.25);padding:.35rem .75rem;border-radius:10px;font-size:.8rem}
+.cbox{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;background:var(--card);border:1px solid var(--brd);padding:1.5rem;border-radius:18px}
+.cbox input,.cbox textarea{width:100%;padding:.8rem 1rem;border-radius:10px;border:1px solid var(--brd);background:var(--bg);color:var(--txt);margin-bottom:.8rem;font-size:.9rem;outline:none}
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:.65rem}
+.cbtn{background:var(--bg);border:1px solid var(--brd);padding:.75rem .9rem;border-radius:10px;font-weight:600;font-size:.84rem;display:flex;align-items:center;justify-content:space-between}
+.cbtn:hover{border-color:var(--acc)}
+.cbtn.full{grid-column:1/-1}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:100;align-items:center;justify-content:center;padding:1rem}
+.modal.open{display:flex}
+.mbox{background:#0f172a;color:#f8fafc;border:1px solid var(--pri);border-radius:18px;max-width:500px;width:100%;padding:1.6rem;position:relative}
+body.light .mbox{background:#fff;color:#0f172a}
+.mclose{position:absolute;top:12px;right:14px;background:none;border:none;color:var(--mut);font-size:1.5rem}
+.fwa{position:fixed;bottom:18px;right:18px;width:52px;height:52px;border-radius:50%;background:var(--wa);color:#052e16;display:flex;align-items:center;justify-content:center;font-size:1.4rem;border:none;box-shadow:0 6px 20px rgba(37,211,102,.4);z-index:90}
+footer{text-align:center;padding:2rem 5% 3rem;color:var(--mut);font-size:.82rem;border-top:1px solid var(--brd);margin-top:1rem}
+@media(max-width:600px){.links a{display:none}.hero h1{font-size:1.75rem}.sgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">AXE MATRIX • AJ</div>
+  <div class="links">
+    <a href="#projets">Projets</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+    <button class="tbtn" onclick="document.body.classList.toggle('light')">🌓</button>
+  </div>
+</header>
 <div class="hero">
-<div class="av">AJ</div>
-<h1>Albert-Junior Tshimbalanga Yann</h1>
-<h2>Développeur Mobile & Game Designer • Kinshasa</h2>
-<p>Je conçois des applications audio haute performance (HD avec Mode DJ, régie Bluetooth multi-enceintes), des assistants vocaux IA hors-ligne et des jeux narratifs sous mon espace créatif personnel <strong>Axe Matrix</strong>.</p>
-<div class="btns"><a href="#projets" class="btn btn-p">Voir mes 4 projets</a><button onclick="wa('Bonjour Albert-Junior, je viens de visiter ton portfolio.')" class="btn btn-w">💬 WhatsApp</button></div>
+  <div class="av-wrap">
+    <img src="https://githubusercontent.com" alt="Albert-Junior" class="av-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="av-fb">AJ</div>
+  </div>
+  <div class="badge-loc">📍 Kinshasa, RDC • Axe Matrix</div>
+  <h1>Albert-Junior Tshimbalanga Yann</h1>
+  <h2>Développeur Mobile, Game Designer & Logisticien</h2>
+  <p>Je conçois des applications Android haute performance (audio HD avec Mode DJ, régie Bluetooth multi-enceintes), des assistants vocaux IA hors-ligne et des jeux narratifs.</p>
+  <div class="btns">
+    <a href="#projets" class="btn btn-p">🚀 Découvrir mes 4 projets</a>
+    <button onclick="wa('Bonjour Albert-Junior, je viens de visiter ton portfolio.')" class="btn btn-w">💬 Discuter sur WhatsApp</button>
+  </div>
 </div>
 <section id="projets">
-<h2 class="stitle">Mes Créations en Cours</h2>
-<p class="ssub">Clique sur « Architecture » pour voir la fiche technique.</p>
-<input type="text" id="q" class="srch" placeholder="🔍 Rechercher (DJ, Kotlin, Bluetooth, Jeu...)" onkeyup="srch()">
-<div class="flts">
-<button class="fbtn act" onclick="flt('all',this)">Tous (4)</button>
-<button class="fbtn" onclick="flt('audio',this)">Audio & Musique</button>
-<button class="fbtn" onclick="flt('ia',this)">IA & Voix</button>
-<button class="fbtn" onclick="flt('game',this)">Jeu Vidéo</button>
-</div>
-<div class="grid">
-<div class="card" data-c="audio"><span class="pill">⚙️ 85%</span><h3>🎵 Vortex</h3><p class="cdesc">Lecteur de musique HD à commande vocale avec Mode DJ pour une musique instantanée en continu (fondu/crossfade), classement par styles et mode 100 % offline.</p><div class="pbar"><div class="pfill" style="width:85%"></div></div><div class="tags"><span class="tag">Audio HD</span><span class="tag">Mode DJ</span><span class="tag">Offline</span></div><div class="cact"><button onclick="det('vortex')" class="clink">🔍 Architecture</button><button onclick="wa('Infos sur Vortex')" class="clink">Tester →</button></div></div>
-
-<div class="card" data-c="ia"><span class="pill">⚙️ 75%</span><h3>🎙️ AXELLE</h3><p class="cdesc">Assistant vocal contextuel et 100 % gratuit ("Hey Axelle") qui adapte la lecture des messages selon l'appareil (écouteurs, haut-parleur, Bluetooth) sans coût serveur.</p><div class="pbar"><div class="pfill" style="width:75%"></div></div><div class="tags"><span class="tag">Kotlin</span><span class="tag">Vosk / Porcupine</span><span class="tag">On-Device AI</span></div><div class="cact"><button onclick="det('axelle')" class="clink">🔍 Architecture</button><button onclick="wa('Infos sur AXELLE')" class="clink">Suivre →</button></div></div>
-
-<div class="card" data-c="audio"><span class="pill">⚙️ 70%</span><h3>🎛️ Matrix</h3><p class="cdesc">Régie sonore portable synchronisant plusieurs enceintes Bluetooth simultanément sans matériel externe, avec calibration anti-latence et modes Miroir, Stéréo Split et Zones.</p><div class="pbar"><div class="pfill" style="width:70%"></div></div><div class="tags"><span class="tag">Kotlin</span><span class="tag">C++ Oboe</span><span class="tag">Multi-Room</span></div><div class="cact"><button onclick="det('matrix')" class="clink">🔍 Architecture</button><button onclick="wa('Infos sur Matrix')" class="clink">Suivre →</button></div></div>
-
-<div class="card" data-c="game"><span class="pill">🎮 GDD 65%</span><h3>🕵️ L'Est le Congo</h3><p class="cdesc">Jeu vidéo d'action-espionnage tactique (style 007) ancré dans l'histoire contemporaine de la RDC (1960 à nos jours), mêlant infiltration sociale et reconstitution fidèle.</p><div class="pbar"><div class="pfill" style="width:65%"></div></div><div class="tags"><span class="tag">Game Design</span><span class="tag">Unreal Engine 5</span><span class="tag">RDC</span></div><div class="cact"><button onclick="det('congo')" class="clink">🔍 Architecture</button><button onclick="wa('Infos sur L Est le Congo')" class="clink">Suivre →</button></div></div>
-</div>
+  <h2 class="stitle">Mes Créations en Cours</h2>
+  <p class="ssub">Clique sur « Architecture » pour explorer la fiche technique détaillée.</p>
+  <input type="text" id="q" class="srch" placeholder="🔍 Rechercher (DJ, Kotlin, Bluetooth, Jeu...)" onkeyup="srch()">
+  <div class="flts">
+    <button class="fbtn act" onclick="flt('all',this)">Tous (4)</button>
+    <button class="fbtn" onclick="flt('audio',this)">Audio & Musique</button>
+    <button class="fbtn" onclick="flt('ia',this)">IA & Voix</button>
+    <button class="fbtn" onclick="flt('game',this)">Jeu Vidéo</button>
+  </div>
+  <div class="grid">
+    <div class="card" data-c="audio">
+      <span class="pill">⚙️ 85%</span>
+      <h3>🎵 Vortex</h3>
+      <p class="cdesc">Lecteur de musique HD à commande vocale avec Mode DJ pour une musique instantanée en continu (fondu/crossfade), classement par styles et mode 100 % offline.</p>
+      <div class="pbar"><div class="pfill" style="width:85%"></div></div>
+      <div class="tags"><span class="tag">Audio HD</span><span class="tag">Mode DJ</span><span class="tag">Offline</span></div>
+      <div class="cact"><button onclick="det('vortex')" class="clink">🔍 Architecture</button><button onclick="wa('Infos sur Vortex')" class="clink">Tester →</button></div>
+    </div>
+    <div class="card" data-c="ia">
+      <span class="pill">⚙️ 75%</span>
+      <h3>🎙️ AXELLE</h3>
+      <p class="cdesc">Assistant vocal contextuel et 100 % gratuit ("Hey Axelle") qui adapte la lecture des messages selon l'appareil (écouteurs, haut-parleur, Bluetooth) sans coût serveur.</p>
+      <div class="pbar"><div class="pfill" style="width:75%"></div></div>
+      <div class="tags"><span class="tag">Kotlin</span><span class="tag">Vosk / Porcupine</span><span class="tag">On-Device AI</span></div>
+      <div class="cact"><button onclick="det('axelle')" class="clink">🔍 Architecture</button><button onclick="wa('Infos sur AXELLE')" class="clink">Suivre →</button></div>
+    </div>
+    <div class="card" data-c="audio">
+      <span class="pill">⚙️ 70%</span>
+      <h3>🎛️ Matrix</h3>
+      <p class="cdesc">Régie sonore portable synchronisant plusieurs enceintes Bluetooth simultanément sans matériel externe, avec calibration anti-latence et modes Miroir, Stéréo Split et Zones.</p>
+      <div class="pbar"><div class="pfill" style="width:70%"></div></div>
+      <div class="tags"><span class="tag">Kotlin</span><span class="tag">C++ Oboe</span><span class="tag">Multi-Room</span></div>
+      <div class="cact"><button onclick="det('matrix')" class="clink">🔍 Architecture</button><button onclick="wa('Infos sur Matrix')" class="clink">Suivre →</button></div>
+    </div>
+    <div class="card" data-c="game">
+      <span class="pill">🎮 GDD 65%</span>
+      <h3>🕵️ L'Est le Congo</h3>
+      <p class="cdesc">Jeu vidéo d'action-espionnage tactique (style 007) ancré dans l'histoire contemporaine de la RDC (1960 à nos jours), mêlant infiltration sociale et reconstitution fidèle.</p>
+      <div class="pbar"><div class="pfill" style="width:65%"></div></div>
+      <div class="tags"><span class="tag">Game Design</span><span class="tag">Unreal Engine 5</span><span class="tag">RDC</span></div>
+      <div class="cact"><button onclick="det('congo')" class="clink">🔍 Architecture</button><button onclick="wa('Infos sur L Est le Congo')" class="clink">Suivre →</button></div>
+    </div>
+  </div>
 </section>
-
-<section id="apropos"><div class="box"><h3 style="color:var(--acc);margin-bottom:.6rem">À propos de moi</h3><p style="color:var(--mut)">Je m'appelle <strong>Albert-Junior Tshimbalanga Yann</strong>. Basé à Kinshasa, je conçois des applications mobiles et jeux narratifs sous mon espace créatif personnel <strong>Axe Matrix</strong> : musique HD avec Mode DJ (<strong>Vortex</strong>), régie multi-enceintes (<strong>Matrix</strong>), assistant vocal privé (<strong>AXELLE</strong>) et jeu historique (<strong>L'Est le Congo</strong>).</p></div></section>
-
-<section id="contact"><h2 class="stitle">Me Contacter</h2><p class="ssub">Écris-moi directement sur WhatsApp ou par e-mail.</p>
-<div class="cbox">
-<form onsubmit="fwa(event)"><input type="text" id="n" placeholder="Votre nom" required><textarea id="m" rows="3" placeholder="Votre message" required></textarea><button type="submit" class="btn btn-w" style="width:100%;justify-content:center">💬 Envoyer sur WhatsApp</button></form>
-<div>
-<button onclick="wa('Bonjour Albert-Junior !')" class="cbtn w">💬 WhatsApp : +243 83 430 8382</button>
-<button onclick="ml()" class="cbtn"><span>✉️ ajtshimbalanga@gmail.com</span><span>↗</span></button>
-<button onclick="cp()" class="cbtn"><span>📋 Copier l'e-mail</span><span id="cps" style="color:var(--acc)">Copier</span></button>
-<button onclick="gh()" class="cbtn"><span>💻 GitHub : Albert-Junior</span><span>↗</span></button>
+<section id="apropos">
+  <h2 class="stitle">À propos & Expertise</h2>
+  <p class="ssub">Alliance entre rigueur opérationnelle et innovation logicielle.</p>
+  <div class="bento">
+    <div class="box">
+      <h3>Mon Parcours</h3>
+      <p style="color:var(--mut);font-size:.92rem">Je m'appelle <strong>Albert-Junior Tshimbalanga Yann</strong>. Basé à Kinshasa, je combine une solide expérience dans la <strong>logistique et la gestion d'entrepôt</strong> avec ma passion pour la création d'applications mobiles intelligentes et de jeux narratifs sous mon espace créatif <strong>Axe Matrix</strong>.</p>
+    </div>
+    <div class="box">
+      <h3>Domaines Clés</h3>
+      <div class="sklist">
+        <span class="sk">📱 Android (Kotlin & C++)</span>
+        <span class="sk">🎧 Audio Haute Définition</span>
+        <span class="sk">🤖 IA Vocale Hors-Ligne</span>
+        <span class="sk">🎮 Game Design (UE5)</span>
+        <span class="sk">📦 Logistique & Stocks</span>
+        <span class="sk">🚀 Entrepreneuriat Tech</span>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="contact">
+  <h2 class="stitle">Me Contacter</h2>
+  <p class="ssub">Un projet, une collaboration ou une question ? Écris-moi directement.</p>
+  <div class="cbox">
+    <form onsubmit="fwa(event)">
+      <input type="text" id="n" placeholder="Votre nom" required>
+      <textarea id="m" rows="3" placeholder="Votre message" required></textarea>
+      <button type="submit" class="btn btn-w" style="width:100%;justify-content:center">💬 Envoyer sur WhatsApp</button>
+    </form>
+    <div class="sgrid">
+      <button onclick="ml()" class="cbtn full"><span>✉️ ajtshimbalanga@gmail.com</span><span>↗</span></button>
+      <button onclick="cp()" class="cbtn full"><span>📋 Copier l'adresse e-mail</span><span id="cps" style="color:var(--acc)">Copier</span></button>
+      <button onclick="op('https://github.com')" class="cbtn"><span>💻 GitHub</span><span>↗</span></button>
+      <button onclick="op('https://linkedin.com')" class="cbtn"><span>💼 LinkedIn</span><span>↗</span></button>
+      <button onclick="op('https://youtube.com')" class="cbtn full"><span>▶️ Chaîne YouTube</span><span>↗</span></button>
+    </div>
+  </div>
+</section>
+<footer>© 2026 <strong>Albert-Junior Tshimbalanga Yann</strong> • Axe Matrix. Tous droits réservés.</footer>
+<div class="modal" id="mod" onclick="if(event.target.id==='mod')this.classList.remove('open')">
+  <div class="mbox">
+    <button class="mclose" onclick="document.getElementById('mod').classList.remove('open')">×</button>
+    <h3 id="mt" style="color:var(--acc);margin-bottom:.5rem"></h3>
+    <p id="md" style="color:var(--mut);margin-bottom:1rem;font-size:.9rem"></p>
+    <ul id="mlist" style="padding-left:1.2rem;margin-bottom:1.2rem;font-size:.88rem"></ul>
+    <button id="mwa" class="btn btn-w" style="width:100%;justify-content:center">💬 Discuter sur WhatsApp</button>
+  </div>
 </div>
-</div></section>
-
-<footer>© 2026 <strong>Albert-Junior Tshimbalanga Yann</strong> (Axe Matrix). Portfolio personnel.</footer>
-
-<div class="modal" id="mod" onclick="if(event.target.id==='mod')this.classList.remove('open')"><div class="mbox"><button class="mclose" onclick="document.getElementById('mod').classList.remove('open')">×</button><h3 id="mt" style="color:var(--acc);margin-bottom:.5rem"></h3><p id="md" style="color:var(--mut);margin-bottom:1rem;font-size:.9rem"></p><ul id="mlist" style="padding-left:1.2rem;margin-bottom:1.2rem;font-size:.88rem"></ul><button id="mwa" class="btn btn-w" style="width:100%;justify-content:center">💬 Discuter sur WhatsApp</button></div></div>
-
-<button onclick="wa('Bonjour Albert-Junior !')" class="fwa">💬 WhatsApp</button>
-
+<button onclick="wa('Bonjour Albert-Junior !')" class="fwa" aria-label="WhatsApp">💬</button>
 <script>
-const t="243"+"834308382",e="ajtshimbalanga"+"@"+"gmail.com",u="https://github.com/"+"Albert-Junior";
-function wa(x){window.open("https://wa.me/"+t+"?text="+encodeURIComponent(x),"_blank")}
+const t="243"+"834308382",e="ajtshimbalanga"+"@"+"gmail.com";
+function wa(x){window.open("https://wa.me"+t+"?text="+encodeURIComponent(x),"_blank")}
 function ml(){window.location.href="mailto:"+e}
-function gh(){window.open(u,"_blank")}
+function op(u){window.open(u,"_blank")}
 function cp(){navigator.clipboard.writeText(e);document.getElementById('cps').textContent="Copié ✓"}
-function fwa(v){v.preventDefault();wa("Bonjour Albert-Junior,\nNom: "+document.getElementById('n').value+"\nMessage: "+document.getElementById('m').value)}
+function fwa(v){v.preventDefault();wa("Bonjour Albert-Junior,\nNom : "+document.getElementById('n').value+"\nMessage : "+document.getElementById('m').value)}
 function flt(c,b){document.querySelectorAll('.fbtn').forEach(x=>x.classList.remove('act'));b.classList.add('act');document.querySelectorAll('.card').forEach(x=>x.classList.toggle('hid',!(c==='all'||x.dataset.c===c)))}
 function srch(){const v=document.getElementById('q').value.toLowerCase();document.querySelectorAll('.card').forEach(x=>x.classList.toggle('hid',!x.textContent.toLowerCase().includes(v)))}
 const db={
